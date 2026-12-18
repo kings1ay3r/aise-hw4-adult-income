@@ -1,0 +1,15 @@
+,auc_drop
+fnlwgt (dropped),0.0
+education (dropped),0.0
+native-country,0.0003
+race,0.0004
+sex,0.0013
+workclass,0.0022
+relationship,0.0042
+hours-per-week,0.0122
+occupation,0.0132
+capital-loss,0.0145
+education-num,0.0282
+age,0.0465
+capital-gain,0.0543
+marital-status,0.0752

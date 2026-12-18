@@ -1,0 +1,14 @@
+data/raw/
+models/*.joblib
+__pycache__/
+.venv/
+*.docx
+*.pptx
+# Coursework files kept out of the public code repo (graded text / study notes)
+*.pdf
+report_draft.md
+primer.md
+build_deck.py
+_pre_humanise/
+_pre_upload/
+.DS_Store

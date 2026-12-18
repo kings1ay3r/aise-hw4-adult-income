@@ -1,0 +1,32 @@
+{
+  "experiment_id": "EXP-05",
+  "data_version": "adult-uci@4b73a16de3b9",
+  "code_version": "src@b838c5ea76b5",
+  "inputs": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "education-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "target": "income >50K (1) vs <=50K (0)",
+  "threshold": 0.5,
+  "test_metrics": {
+    "accuracy": 0.8733,
+    "precision": 0.7736,
+    "recall": 0.6555,
+    "f1": 0.7096,
+    "roc_auc": 0.9282
+  },
+  "intended_use": "Coursework demonstration only. Not for decisions about real people.",
+  "known_limitations": "1994 US census data; protected attributes and proxies present; see fairness_by_sex.json."
+}

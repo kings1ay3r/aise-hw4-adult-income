@@ -1,0 +1,26 @@
+{
+  "EXP-05": {
+    "Female": {
+      "n": 5421,
+      "selection_rate": 0.082,
+      "tpr": 0.592
+    },
+    "Male": {
+      "n": 10860,
+      "selection_rate": 0.259,
+      "tpr": 0.667
+    }
+  },
+  "EXP-07": {
+    "Female": {
+      "n": 5421,
+      "selection_rate": 0.086,
+      "tpr": 0.593
+    },
+    "Male": {
+      "n": 10860,
+      "selection_rate": 0.26,
+      "tpr": 0.671
+    }
+  }
+}

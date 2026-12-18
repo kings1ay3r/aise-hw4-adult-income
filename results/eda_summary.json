@@ -1,0 +1,90 @@
+{
+  "train_shape": [
+    32561,
+    15
+  ],
+  "test_shape": [
+    16281,
+    15
+  ],
+  "numeric": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "categorical": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "missing_train": {
+    "workclass": 1836,
+    "occupation": 1843,
+    "native-country": 583
+  },
+  "missing_test": {
+    "workclass": 963,
+    "occupation": 966,
+    "native-country": 274
+  },
+  "rows_with_any_missing_train": 2399,
+  "duplicates_train": 24,
+  "positive_rate_train": 0.2408,
+  "positive_rate_test": 0.2362,
+  "skew": {
+    "age": 0.56,
+    "fnlwgt": 1.45,
+    "education-num": -0.31,
+    "capital-gain": 11.95,
+    "capital-loss": 4.59,
+    "hours-per-week": 0.23
+  },
+  "zero_share": {
+    "capital-gain": 0.917,
+    "capital-loss": 0.953
+  },
+  "capital_gain_99999": 159,
+  "cardinality": {
+    "workclass": 8,
+    "education": 16,
+    "marital-status": 7,
+    "occupation": 14,
+    "relationship": 6,
+    "race": 5,
+    "sex": 2,
+    "native-country": 41
+  },
+  "corr_with_target": {
+    "age": 0.234,
+    "fnlwgt": -0.009,
+    "education-num": 0.335,
+    "capital-gain": 0.223,
+    "capital-loss": 0.151,
+    "hours-per-week": 0.23
+  },
+  "pos_rate_by_sex": {
+    "Female": 0.109,
+    "Male": 0.306
+  },
+  "pos_rate_workclass_missing": {
+    "present": 0.249,
+    "missing": 0.104
+  },
+  "pos_rate_by_marital": {
+    "Divorced": 0.104,
+    "Married-AF-spouse": 0.435,
+    "Married-civ-spouse": 0.447,
+    "Married-spouse-absent": 0.081,
+    "Never-married": 0.046,
+    "Separated": 0.064,
+    "Widowed": 0.086
+  }
+}
